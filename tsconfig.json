@@ -30,6 +30,9 @@
       ],
        "/opt/nodejs/productsEventsLayer":[
         "lambda/products/layers/productsEventsLayer/nodejs/productsEvent"
+      ],
+      "/opt/nodejs/ordersLayer":[
+        "lambda/orders/layers/ordersLayer/nodejs/ordersRepository"
       ]
     }
   },

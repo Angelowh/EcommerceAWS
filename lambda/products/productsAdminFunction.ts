@@ -132,7 +132,7 @@ function sendProductEvent(
   return lambdaClient
     .invoke({
       FunctionName: productEventFunctionName,
-      InvocationType: 'RequestResponse',
+      InvocationType: 'Event',
       Payload: JSON.stringify(event),
     })
     .promise();
